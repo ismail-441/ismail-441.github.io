@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.priceapp.calculator",
+    "sha256_cert_fingerprints": ["4F:1F:F7:F5:80:D6:5F:FF:F8:80:0E:DA:94:E2:E3:57:C3:69:8E:B1:D8:3A:7C:16:2C:7C:2F:17:1C:69:95:16"]
+  }
+}]
